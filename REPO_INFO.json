@@ -1,0 +1,18 @@
+{
+  "name": "mall-swarm-mbg",
+  "system": "mall-swarm",
+  "role": "LIBRARY",
+  "description": "持久层代码模块：MyBatisGenerator 生成的 Model / Example / Mapper 接口及 XML 映射（对应 document/sql/mall.sql 的 mall 数据库）。",
+  "techStack": "Java 17 / Spring Boot 3.5.14 / MyBatis / PageHelper / Druid / MySQL",
+  "isEntry": false,
+  "allowAgentModify": true,
+  "buildCommand": "mvn -q -DskipTests install",
+  "testCommand": "mvn -q test",
+  "dependsOn": [
+    "mall-swarm-common"
+  ],
+  "modules": [
+    "mall-mbg"
+  ],
+  "language": "Java"
+}
